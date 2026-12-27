@@ -1,0 +1,18 @@
+{
+  "name": "onepersoncompany-mcp",
+  "version": "1.6.0",
+  "description": "Stdio & HTTP proxy MCP client for the One Person Company v1.6.0 deterministic US LLC, Form 5472, FinCEN BOI, Form SS-4 EIN, Banking KYC, MoR break-even, and Founder Execution Dossier engine.",
+  "type": "module",
+  "bin": {
+    "onepersoncompany-mcp": "./index.js"
+  },
+  "main": "./index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

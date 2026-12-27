@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "com.onepersoncompany/decision-engine",
+  "description": "Zero-auth deterministic calculators for US LLC state fees, IRS Form 5472 deadlines, FinCEN BOI exemptions, Non-SSN Form SS-4 EIN faxing, Mercury/Airwallex/Stripe KYC readiness, Single vs Multi-Member Form 1065 traps, Merchant of Record vs US LLC break-even, CA SB 122 2027 LLC tax, and custom Founder Execution Dossiers.",
+  "version": "1.6.0",
+  "websiteUrl": "https://onepersoncompany.com/mcp",
+  "repository": {
+    "url": "https://github.com/xq002011-cpu/us-llc-5472-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://onepersoncompany.com/api/mcp"
+    }
+  ]
+}
