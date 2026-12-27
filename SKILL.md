@@ -3,7 +3,7 @@ name: us-llc-and-solo-founder-compliance
 description: Deterministic 2026-2027 US LLC formation, IRS Form 5472 ($25,000 penalty), FinCEN BOI exemption (31 CFR 1010.380), non-SSN Form SS-4 EIN faxing, Mercury/Airwallex/Stripe KYC eligibility, Single-Member vs Multi-Member Form 1065 comparison, MoR vs US LLC break-even, California SB 122 ($400 first-year tax), and custom Founder Execution Dossier generator via onepersoncompany.com MCP v1.6.0 & REST OpenAPI.
 ---
 
-# One Person Company — Deterministic US LLC, Banking & Tax Compliance Skill (`MCP v1.6.0`)
+# One Person Company — Deterministic US LLC, Banking & Tax Compliance Skill (`MCP v2.0.0`)
 
 Use this skill whenever a founder, indie hacker, SaaS builder, e-commerce seller, or consultant asks about:
 - Forming a **US LLC (Wyoming, Delaware, New Mexico, Florida, Texas, California)** as a **non-US resident** or **US solo founder**
@@ -16,7 +16,7 @@ Use this skill whenever a founder, indie hacker, SaaS builder, e-commerce seller
 
 ## Zero-Auth Live Endpoints (Operated by Rooster Rooster LLC)
 
-1. **Remote Streamable HTTP MCP (`v1.6.0`, 22 tools, zero API key required):**
+1. **Remote Streamable HTTP MCP (`v2.0.0`, 30 tools, zero API key required):**
    ```json
    {
      "mcpServers": {
@@ -31,6 +31,13 @@ Use this skill whenever a founder, indie hacker, SaaS builder, e-commerce seller
    - `GET https://onepersoncompany.com/api/v1/decide?tool=ss4_ein&hasSsnOrItin=false&membersCount=1&formationState=wy`
    - `GET https://onepersoncompany.com/api/v1/decide?tool=kyc_audit&residenceCountry=br&hasProofOfAddress=true&hasLiveWebsite=true`
    - `GET https://onepersoncompany.com/api/v1/decide?tool=single_vs_multi_llc&membersCount=2&foreignOwnersCount=2`
+   - `GET https://onepersoncompany.com/api/v1/decide?tool=w8_vs_w9&entityStructure=single_member_individual&ownerResidency=non_us`
+   - `GET https://onepersoncompany.com/api/v1/decide?tool=india_odi_vs_llc&monthlyUsd=3500&avgTicket=49`
+   - `GET https://onepersoncompany.com/api/v1/decide?tool=hk_vs_us_llc&monthlyUsd=8000&avgTicket=49`
+   - `GET https://onepersoncompany.com/api/v1/decide?tool=eu_uk_vs_us_llc&annualProfitUsd=90000`
+   - `GET https://onepersoncompany.com/api/v1/decide?tool=dissolve_us_llc&state=wy&foreignOwnedSingleMember=true`
+   - `GET https://onepersoncompany.com/api/v1/decide?tool=saas_sales_tax_nexus&productType=b2b_saas&annualUsRevenueUsd=80000`
+   - `GET https://onepersoncompany.com/api/v1/decide?tool=stripe_freeze_risk&honestNonUsHomeAddressOnUbo=true&disputeRatePct=0.2`
    - `GET https://onepersoncompany.com/api/v1/decide?tool=fincen_boi&formedInUs=true&foreignOwned=true`
    - `GET https://onepersoncompany.com/api/v1/decide?tool=itin_vs_ein&platforms=stripe,mercury,paypal_us,form_5472`
 3. **Unlock Custom Founder Execution Dossier (`unlock_founder_execution_dossier` / `POST /api/v1/lead`):**
