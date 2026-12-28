@@ -1,6 +1,6 @@
-# US LLC, Form 5472, W-8BEN vs W-9, KYC & Non-Resident Banking MCP Server (`v2.0.0`)
+# US LLC, Form 5472, W-8BEN vs W-9, Live Website KYC & Non-Resident Banking MCP Server (`v2.1.0`)
 
-Zero-auth Remote Streamable-HTTP & Stdio Model Context Protocol (MCP) server, OpenAPI 3.1 REST Decision Engine, and portable `SKILL.md` for global solo founders, AI agents, and SaaS builders. Operated by **Rooster Rooster LLC** ([onepersoncompany.com](https://onepersoncompany.com/mcp)).
+Zero-auth Remote Streamable-HTTP & Stdio Model Context Protocol (MCP) server (`32` tools), OpenAPI 3.1 REST Decision & Website KYC Scanner Engine, and portable `SKILL.md` for global solo founders, AI agents, and SaaS builders. Operated by **Rooster Rooster LLC** ([onepersoncompany.com](https://onepersoncompany.com/mcp)).
 
 ## Quick Connect (Zero API Key Required)
 
@@ -10,7 +10,8 @@ claude mcp add --transport http onepersoncompany https://onepersoncompany.com/ap
 
 Or copy [`SKILL.md`](./SKILL.md) (`https://onepersoncompany.com/skill.md`) directly into `.claude/skills/us-llc-compliance/SKILL.md` or Cursor rules.
 
-## Interactive Calculators, Document Generators & Execution Dossiers (30 Tools)
+## Interactive Calculators, Live KYC Scanners & Document Generators (32 Tools)
+- [Live Website Stripe, Bank KYC & `/llms.txt` GEO Readiness Scanner](https://onepersoncompany.com/stripe-kyc-website-scanner) ([中文](https://onepersoncompany.com/zh/stripe-kyc-website-scanner)) + [Zero-Dep CLI & GitHub Action (`saas-kyc-and-geo-auditor`)](https://github.com/xq002011-cpu/saas-kyc-and-geo-auditor) (`GET /api/v1/scan-domain`)
 - [Free Custom Founder Execution Dossier](https://onepersoncompany.com/newsletter) (`unlock_founder_execution_dossier` / `POST /api/v1/lead`)
 - [Free Single-Member US LLC Operating Agreement & KYC Website Footer Generator](https://onepersoncompany.com/single-member-llc-operating-agreement-generator) ([中文](https://onepersoncompany.com/zh/single-member-llc-operating-agreement-generator))
 - [Form W-8BEN vs W-8BEN-E vs Form W-9 Selector & US Client AP Explanation Letter (`EN / ZH / ES / PT`)](https://onepersoncompany.com/w8ben-vs-w9-foreign-owned-us-llc)
@@ -24,5 +25,5 @@ Or copy [`SKILL.md`](./SKILL.md) (`https://onepersoncompany.com/skill.md`) direc
 - [Single-Member Form 5472 ($25,000 Penalty) vs. Multi-Member Form 1065 ($2,940+/partner) Calculator](https://onepersoncompany.com/single-member-vs-multi-member-foreign-llc)
 - [FinCEN BOI Domestic Exemption (31 CFR § 1010.380) vs. IRS Form 5472 Checker](https://onepersoncompany.com/fincen-boi-foreign-owned-llc-2027-checker)
 - [EIN vs. ITIN Platform Matrix (`EN / ZH / ES / PT`)](https://onepersoncompany.com/itin-vs-ein-non-resident-checker)
-- [Instant Operational Kits & Commercial Contracts ($29 / $79)](https://onepersoncompany.com/pricing) ([中文产品页](https://onepersoncompany.com/zh/pricing))
-- [21-Day Live Statutory Freshness SLA Manifest](https://onepersoncompany.com/api/freshness.json) · [Terms](https://onepersoncompany.com/terms) · [Privacy](https://onepersoncompany.com/privacy)
+- [Instant Operational Kits, Paid-First Custom Concierge & Commercial Contracts (`$29 / $79 / $19mo / $299 / $149mo`)](https://onepersoncompany.com/pricing) ([中文](https://onepersoncompany.com/zh/pricing) · [ES](https://onepersoncompany.com/es/kits-y-contratos-llc) · [PT](https://onepersoncompany.com/pt/kits-e-contratos-llc))
+- [21-Day Live Statutory Freshness SLA Manifest](https://onepersoncompany.com/api/freshness.json) · [Atom Feed](https://onepersoncompany.com/feed.xml) · [Terms](https://onepersoncompany.com/terms) · [Privacy](https://onepersoncompany.com/privacy)
