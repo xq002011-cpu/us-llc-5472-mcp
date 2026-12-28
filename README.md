@@ -1,5 +1,7 @@
 # US LLC, Form 5472, W-8BEN vs W-9, Live Website KYC & Non-Resident Banking MCP Server (`v2.2.0`)
 
+[![us-llc-5472-mcp MCP server](https://glama.ai/mcp/servers/xq002011-cpu/us-llc-5472-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xq002011-cpu/us-llc-5472-mcp)
+
 Zero-auth Remote Streamable-HTTP & Stdio Model Context Protocol (MCP) server (`36` tools), OpenAPI 3.1 REST Decision & Website KYC Scanner Engine, and portable `SKILL.md` for global solo founders, AI agents, and SaaS builders. Operated by **Rooster Rooster LLC** ([onepersoncompany.com](https://onepersoncompany.com/mcp)).
 
 ## Quick Connect (Zero API Key Required)
@@ -9,6 +11,12 @@ claude mcp add --transport http onepersoncompany https://onepersoncompany.com/ap
 ```
 
 Or copy [`SKILL.md`](./SKILL.md) (`https://onepersoncompany.com/skill.md`) directly into `.claude/skills/us-llc-compliance/SKILL.md` or Cursor rules.
+
+## Glama MCP Server Listing & Online Inspector
+
+View our verified server profile on [Glama (`xq002011-cpu/us-llc-5472-mcp`)](https://glama.ai/mcp/servers/xq002011-cpu/us-llc-5472-mcp), where you can:
+- Browse all 36 US LLC, IRS Form 5472, W-8BEN vs W-9, non-resident banking KYC, and website Stripe-underwriting tools and inspect the server quality score
+- Test the server online before installing using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## Interactive Calculators, Live KYC Scanners & Document Generators (36 Tools)
 - [Live Website Stripe, Bank KYC & `/llms.txt` GEO Readiness Scanner](https://onepersoncompany.com/stripe-kyc-website-scanner) ([中文](https://onepersoncompany.com/zh/stripe-kyc-website-scanner)) + [Zero-Dep CLI & GitHub Action (`saas-kyc-and-geo-auditor`)](https://github.com/xq002011-cpu/saas-kyc-and-geo-auditor) (`GET /api/v1/scan-domain`)
