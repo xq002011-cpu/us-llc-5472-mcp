@@ -1,4 +1,4 @@
-# US LLC, Form 5472, W-8BEN vs W-9, Live Website KYC & Non-Resident Banking MCP Server (`v2.2.0`)
+# US LLC, Form 5472, W-8BEN vs W-9, Live Website KYC & Non-Resident Banking MCP Server (`v2.2.1`)
 
 [![us-llc-5472-mcp MCP server](https://glama.ai/mcp/servers/xq002011-cpu/us-llc-5472-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xq002011-cpu/us-llc-5472-mcp)
 

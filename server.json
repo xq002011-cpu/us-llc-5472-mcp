@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
   "name": "com.onepersoncompany/decision-engine",
   "description": "Zero-auth deterministic calculators (36 tools) for US LLC state fees, IRS Form 5472 deadlines, FinCEN BOI exemptions, W-8BEN vs W-9, non-resident Form SS-4 EIN faxing, Mercury/Airwallex/Stripe KYC readiness, Merchant of Record vs US LLC break-even, CA SB 122 2027 LLC tax, and live website Stripe-underwriting scans.",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "websiteUrl": "https://onepersoncompany.com/mcp",
   "repository": {
     "url": "https://github.com/xq002011-cpu/us-llc-5472-mcp",

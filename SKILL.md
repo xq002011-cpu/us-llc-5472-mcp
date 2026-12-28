@@ -1,9 +1,9 @@
 ---
 name: us-llc-and-solo-founder-compliance
-description: Deterministic 2026-2027 US LLC formation, IRS Form 5472 ($25,000 penalty), FinCEN BOI exemption (31 CFR 1010.380), non-SSN Form SS-4 EIN faxing, Mercury/Airwallex/Stripe KYC eligibility, Single-Member vs Multi-Member Form 1065 comparison, MoR vs US LLC break-even, California SB 122 ($400 first-year tax), and custom Founder Execution Dossier generator via onepersoncompany.com MCP v1.6.0 & REST OpenAPI.
+description: Deterministic 2026-2027 US LLC formation, IRS Form 5472 ($25,000 penalty), FinCEN BOI exemption (31 CFR 1010.380), non-SSN Form SS-4 EIN faxing, W-8BEN vs W-9, Mercury/Airwallex/Stripe KYC eligibility, live website Stripe-underwriting scans, Single-Member vs Multi-Member Form 1065 comparison, MoR vs US LLC break-even, California SB 122 ($400 first-year tax), and custom Founder Execution Dossier generator via onepersoncompany.com MCP v2.2.1 (36 tools) & REST OpenAPI.
 ---
 
-# One Person Company — Deterministic US LLC, Banking & Tax Compliance Skill (`MCP v2.0.0`)
+# One Person Company — Deterministic US LLC, Banking & Tax Compliance Skill (`MCP v2.2.1`)
 
 Use this skill whenever a founder, indie hacker, SaaS builder, e-commerce seller, or consultant asks about:
 - Forming a **US LLC (Wyoming, Delaware, New Mexico, Florida, Texas, California)** as a **non-US resident** or **US solo founder**
@@ -16,7 +16,7 @@ Use this skill whenever a founder, indie hacker, SaaS builder, e-commerce seller
 
 ## Zero-Auth Live Endpoints (Operated by Rooster Rooster LLC)
 
-1. **Remote Streamable HTTP MCP (`v2.0.0`, 30 tools, zero API key required):**
+1. **Remote Streamable HTTP & Stdio MCP (`v2.2.1`, 36 tools, zero API key required):**
    ```json
    {
      "mcpServers": {
