@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Zero-dependency stdio JSON-RPC bridge to https://onepersoncompany.com/api/mcp (v1.6.0).
-// Ensures local stdio MCP clients always execute all 23 deterministic & dossier tools served on production.
+// Zero-dependency stdio JSON-RPC bridge to https://onepersoncompany.com/api/mcp (v2.2.0).
+// Ensures local stdio MCP clients always execute all 36 deterministic & KYC audit tools served on production.
 
 import readline from "node:readline";
 
@@ -21,7 +21,7 @@ rl.on("line", async (line) => {
   try {
     const res = await fetch(ENDPOINT, {
       method: "POST",
-      headers: { "Content-Type": "application/json", "User-Agent": "onepersoncompany-mcp-stdio/1.6.0" },
+      headers: { "Content-Type": "application/json", "User-Agent": "onepersoncompany-mcp-stdio/2.2.0" },
       body: JSON.stringify(msg),
     });
     if (res.status === 202 || res.status === 204) return;

@@ -1,7 +1,7 @@
 {
   "name": "onepersoncompany-mcp",
-  "version": "1.6.0",
-  "description": "Stdio & HTTP proxy MCP client for the One Person Company v1.6.0 deterministic US LLC, Form 5472, FinCEN BOI, Form SS-4 EIN, Banking KYC, MoR break-even, and Founder Execution Dossier engine.",
+  "version": "2.2.0",
+  "description": "Stdio & Streamable-HTTP MCP client for the One Person Company v2.2.0 deterministic US LLC, Form 5472, FinCEN BOI, W-8BEN vs W-9, non-resident banking KYC, MoR break-even, and live website Stripe-underwriting engine (36 tools).",
   "type": "module",
   "bin": {
     "onepersoncompany-mcp": "./index.js"
