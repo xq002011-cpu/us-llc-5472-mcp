@@ -1,6 +1,6 @@
-# US LLC, Form 5472, W-8BEN vs W-9, Live Website KYC & Non-Resident Banking MCP Server (`v2.1.0`)
+# US LLC, Form 5472, W-8BEN vs W-9, Live Website KYC & Non-Resident Banking MCP Server (`v2.2.0`)
 
-Zero-auth Remote Streamable-HTTP & Stdio Model Context Protocol (MCP) server (`32` tools), OpenAPI 3.1 REST Decision & Website KYC Scanner Engine, and portable `SKILL.md` for global solo founders, AI agents, and SaaS builders. Operated by **Rooster Rooster LLC** ([onepersoncompany.com](https://onepersoncompany.com/mcp)).
+Zero-auth Remote Streamable-HTTP & Stdio Model Context Protocol (MCP) server (`36` tools), OpenAPI 3.1 REST Decision & Website KYC Scanner Engine, and portable `SKILL.md` for global solo founders, AI agents, and SaaS builders. Operated by **Rooster Rooster LLC** ([onepersoncompany.com](https://onepersoncompany.com/mcp)).
 
 ## Quick Connect (Zero API Key Required)
 
@@ -10,8 +10,10 @@ claude mcp add --transport http onepersoncompany https://onepersoncompany.com/ap
 
 Or copy [`SKILL.md`](./SKILL.md) (`https://onepersoncompany.com/skill.md`) directly into `.claude/skills/us-llc-compliance/SKILL.md` or Cursor rules.
 
-## Interactive Calculators, Live KYC Scanners & Document Generators (32 Tools)
+## Interactive Calculators, Live KYC Scanners & Document Generators (36 Tools)
 - [Live Website Stripe, Bank KYC & `/llms.txt` GEO Readiness Scanner](https://onepersoncompany.com/stripe-kyc-website-scanner) ([中文](https://onepersoncompany.com/zh/stripe-kyc-website-scanner)) + [Zero-Dep CLI & GitHub Action (`saas-kyc-and-geo-auditor`)](https://github.com/xq002011-cpu/saas-kyc-and-geo-auditor) (`GET /api/v1/scan-domain`)
+- [Pre-Formation US LLC Name Banking-Red-Flag Checker](https://onepersoncompany.com/us-llc-name-banking-risk-checker) ([中文](https://onepersoncompany.com/zh/us-llc-name-banking-risk-checker)) · [US Address (CMRA Blacklist) & Carrier eSIM KYC Checker](https://onepersoncompany.com/us-llc-virtual-address-and-phone-kyc-checker) ([中文](https://onepersoncompany.com/zh/us-llc-address-and-phone-kyc-guide))
+- [Apple Developer & Google Play Organization + Free D-U-N-S US LLC Calculator](https://onepersoncompany.com/apple-developer-google-play-duns-us-llc-guide) ([中文](https://onepersoncompany.com/zh/apple-developer-duns-us-llc-guide)) · [Switch Overpriced Registered Agent & Owner-Draw FX Calculator](https://onepersoncompany.com/switch-us-llc-registered-agent-cost-calculator) ([中文](https://onepersoncompany.com/zh/switch-us-llc-registered-agent-guide))
 - [Free Custom Founder Execution Dossier](https://onepersoncompany.com/newsletter) (`unlock_founder_execution_dossier` / `POST /api/v1/lead`)
 - [Free Single-Member US LLC Operating Agreement & KYC Website Footer Generator](https://onepersoncompany.com/single-member-llc-operating-agreement-generator) ([中文](https://onepersoncompany.com/zh/single-member-llc-operating-agreement-generator))
 - [Form W-8BEN vs W-8BEN-E vs Form W-9 Selector & US Client AP Explanation Letter (`EN / ZH / ES / PT`)](https://onepersoncompany.com/w8ben-vs-w9-foreign-owned-us-llc)
