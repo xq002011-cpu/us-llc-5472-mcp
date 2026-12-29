@@ -1,7 +1,7 @@
 {
   "name": "onepersoncompany-mcp",
-  "version": "2.2.1",
-  "description": "Stdio & Streamable-HTTP MCP server for the One Person Company v2.2.1 deterministic US LLC, Form 5472, FinCEN BOI, W-8BEN vs W-9, non-resident banking KYC, MoR break-even, and live website Stripe-underwriting engine (36 tools).",
+  "version": "2.4.0",
+  "description": "Zero-dependency stdio & Streamable-HTTP MCP server for One Person Company v2.4.0: 38 deterministic US LLC, IRS Form 5472, EIN/ITIN, W-8/W-9, MoR break-even, and Stripe/bank KYC tools.",
   "type": "module",
   "homepage": "https://onepersoncompany.com/mcp",
   "repository": {

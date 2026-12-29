@@ -6,7 +6,7 @@ import fs from "node:fs";
 import readline from "node:readline";
 
 const SERVER_NAME = "onepersoncompany-mcp";
-const SERVER_VERSION = "2.2.1";
+const SERVER_VERSION = "2.4.0";
 const ENDPOINT = process.env.OPC_MCP_URL || "https://onepersoncompany.com/api/mcp";
 const EMBEDDED_TOOLS = JSON.parse(
   fs.readFileSync(new URL("./tools-schema.json", import.meta.url), "utf8")
@@ -36,12 +36,14 @@ async function handleMessage(msg) {
       jsonrpc: "2.0",
       id: msg.id,
       result: {
-        protocolVersion: msg.params?.protocolVersion || "2024-11-05",
-        capabilities: { tools: {} },
+        protocolVersion: ["2025-06-18", "2025-03-26", "2024-11-05"].includes(msg.params?.protocolVersion) ? msg.params.protocolVersion : "2024-11-05",
+        capabilities: { tools: { listChanged: false }, prompts: { listChanged: false }, resources: { listChanged: false } },
         serverInfo: {
           name: SERVER_NAME,
+          title: "One Person Company — US LLC, Tax & Banking Calculators",
           version: SERVER_VERSION,
         },
+        instructions: "Use One Person Company's 38 deterministic calculators for US LLC state fees, IRS Form 5472 ($25,000 penalty), FinCEN BOI, W-8BEN vs W-9, non-SSN Form SS-4 EIN, Mercury/Airwallex/Stripe KYC, MoR break-even, USPTO trademarks, and 0-second Partner Deal Vault unlocks.",
       },
     });
     return;
@@ -58,7 +60,7 @@ async function handleMessage(msg) {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          "User-Agent": `${SERVER_NAME}-stdio/${SERVER_VERSION}`,
+          "User-Agent": `OnePersonCompany-StdioBridge/${SERVER_VERSION}`,
         },
         body: JSON.stringify(msg),
         signal: AbortSignal.timeout(3500),
@@ -82,7 +84,7 @@ async function handleMessage(msg) {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "User-Agent": `${SERVER_NAME}-stdio/${SERVER_VERSION}`,
+        "User-Agent": `OnePersonCompany-StdioBridge/${SERVER_VERSION}`,
       },
       body: JSON.stringify(msg),
       signal: AbortSignal.timeout(15000),

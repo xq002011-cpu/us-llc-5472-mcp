@@ -10,6 +10,14 @@
           "description": "Optional state code: wy, de, nm, tx, or fl"
         }
       }
+    },
+    "title": "Get LLC State Fees",
+    "annotations": {
+      "title": "Get LLC State Fees",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -27,6 +35,14 @@
           "description": "Whether raising institutional US venture capital (default false)"
         }
       }
+    },
+    "title": "Compare LLC States 3year",
+    "annotations": {
+      "title": "Compare LLC States 3year",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -47,6 +63,14 @@
           "description": "Whether a US LLC is formed or planned (default true)"
         }
       }
+    },
+    "title": "Check ITIN Vs EIN Requirements",
+    "annotations": {
+      "title": "Check ITIN Vs EIN Requirements",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -72,6 +96,14 @@
           "description": "For non-US companies: whether registered with a US Secretary of State to do business (default true)"
         }
       }
+    },
+    "title": "Check Fincen BOI Exemption",
+    "annotations": {
+      "title": "Check Fincen BOI Exemption",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -81,21 +113,33 @@
       "type": "object",
       "properties": {
         "profit": {
-          "type": "number"
+          "type": "number",
+          "description": "Annual net 1099 or freelance business profit in USD"
         },
         "status": {
-          "type": "string"
+          "type": "string",
+          "description": "US federal filing status: single, married, or head (default single)"
         },
         "w2": {
-          "type": "number"
+          "type": "number",
+          "description": "Optional annual W-2 wage income in USD (default 0)"
         },
         "stateRate": {
-          "type": "number"
+          "type": "number",
+          "description": "Optional state income tax rate percentage, e.g. 5 (default 0)"
         }
       },
       "required": [
         "profit"
       ]
+    },
+    "title": "Estimate 1099 Tax",
+    "annotations": {
+      "title": "Estimate 1099 Tax",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -105,22 +149,34 @@
       "type": "object",
       "properties": {
         "profit": {
-          "type": "number"
+          "type": "number",
+          "description": "Annual net business profit before owner salary in USD"
         },
         "salary": {
-          "type": "number"
+          "type": "number",
+          "description": "Proposed annual S-Corp reasonable W-2 owner salary in USD"
         },
         "status": {
-          "type": "string"
+          "type": "string",
+          "description": "US federal filing status: single or married (default single)"
         },
         "stateRate": {
-          "type": "number"
+          "type": "number",
+          "description": "Optional state income tax rate percentage (default 0)"
         }
       },
       "required": [
         "profit",
         "salary"
       ]
+    },
+    "title": "Compare Scorp Vs LLC",
+    "annotations": {
+      "title": "Compare Scorp Vs LLC",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -130,12 +186,22 @@
       "type": "object",
       "properties": {
         "yearEndMonth": {
-          "type": "number"
+          "type": "number",
+          "description": "Fiscal year-end month number from 1 to 12 (default 12 for calendar year)"
         },
         "taxYear": {
-          "type": "number"
+          "type": "number",
+          "description": "Tax year being reported, e.g. 2026"
         }
       }
+    },
+    "title": "Form 5472 Deadline",
+    "annotations": {
+      "title": "Form 5472 Deadline",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -161,6 +227,14 @@
           "description": "Business model: saas, ai, digital, ecommerce, consulting, or physical"
         }
       }
+    },
+    "title": "Calculate MOR Vs US LLC Breakeven",
+    "annotations": {
+      "title": "Calculate MOR Vs US LLC Breakeven",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -186,6 +260,14 @@
           "description": "Annual California gross revenue in USD (default 120000)"
         }
       }
+    },
+    "title": "Calculate California 2027 LLC Tax",
+    "annotations": {
+      "title": "Calculate California 2027 LLC Tax",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -207,6 +289,14 @@
           "description": "Monthly non-USD currency conversion volume in USD (default 3000)"
         }
       }
+    },
+    "title": "Check Nonresident Bank Eligibility",
+    "annotations": {
+      "title": "Check Nonresident Bank Eligibility",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -236,6 +326,14 @@
           "description": "Primary business activity, e.g. saas, ai, ecommerce, consulting"
         }
       }
+    },
+    "title": "Audit Form SS4 Foreign EIN",
+    "annotations": {
+      "title": "Audit Form SS4 Foreign EIN",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -265,6 +363,14 @@
           "description": "Business model: saas, ai, ecommerce, consulting, digital, crypto, dropshipping_no_inventory"
         }
       }
+    },
+    "title": "Audit Mercury Stripe KYC",
+    "annotations": {
+      "title": "Audit Mercury Stripe KYC",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -286,6 +392,14 @@
           "description": "True if LLC has US employees, US physical office, or US dependent agent (default false)"
         }
       }
+    },
+    "title": "Compare Single Vs Multi Member Foreign LLC",
+    "annotations": {
+      "title": "Compare Single Vs Multi Member Foreign LLC",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -315,6 +429,14 @@
           "description": "Beneficial owner residence country"
         }
       }
+    },
+    "title": "Check W8 Vs W9 For US LLC",
+    "annotations": {
+      "title": "Check W8 Vs W9 For US LLC",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -336,6 +458,14 @@
           "description": "True if raising institutional US venture capital / YC (default false)"
         }
       }
+    },
+    "title": "Compare India ODI Vs MOR US LLC",
+    "annotations": {
+      "title": "Compare India ODI Vs MOR US LLC",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -353,6 +483,14 @@
           "description": "Average transaction amount in USD (default 49)"
         }
       }
+    },
+    "title": "Compare HK Ltd Vs US Wyoming LLC",
+    "annotations": {
+      "title": "Compare HK Ltd Vs US Wyoming LLC",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -370,6 +508,14 @@
           "description": "territorial_or_nomad or high_tax_eu_or_uk_resident"
         }
       }
+    },
+    "title": "Compare EU UK Entity Vs US LLC",
+    "annotations": {
+      "title": "Compare EU UK Entity Vs US LLC",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -395,6 +541,14 @@
           "description": "True to include done-for-you state dissolution filing fee (default false)"
         }
       }
+    },
+    "title": "Check US LLC Dissolution Cost And Steps",
+    "annotations": {
+      "title": "Check US LLC Dissolution Cost And Steps",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -424,6 +578,14 @@
           "description": "True if you have US employees, physical office, or US FBA warehouse inventory (default false)"
         }
       }
+    },
+    "title": "Check SAAS Sales Tax And VAT Exposure",
+    "annotations": {
+      "title": "Check SAAS Sales Tax And VAT Exposure",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -453,6 +615,14 @@
           "description": "True if secondary MoR (Dodo/Paddle) and secondary USD bank (Airwallex/Mercury/Wise) are ready (default false)"
         }
       }
+    },
+    "title": "Audit Stripe Freeze Risk",
+    "annotations": {
+      "title": "Audit Stripe Freeze Risk",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -469,6 +639,14 @@
       "required": [
         "domain"
       ]
+    },
+    "title": "Scan Domain KYC And Stripe Readiness",
+    "annotations": {
+      "title": "Scan Domain KYC And Stripe Readiness",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
     }
   },
   {
@@ -489,6 +667,14 @@
       "required": [
         "proposedName"
       ]
+    },
+    "title": "Check US LLC Name Banking Risk",
+    "annotations": {
+      "title": "Check US LLC Name Banking Risk",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -517,6 +703,14 @@
           "description": "Target platforms, e.g. ['mercury','airwallex','stripe','wise','amazon']"
         }
       }
+    },
+    "title": "Audit US Address And Phone KYC",
+    "annotations": {
+      "title": "Audit US Address And Phone KYC",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -538,6 +732,14 @@
           "description": "True if live HTTPS /privacy, /terms, and /refund pages naming the LLC are deployed (default false)"
         }
       }
+    },
+    "title": "Check App Store DUNS LLC Readiness",
+    "annotations": {
+      "title": "Check App Store DUNS LLC Readiness",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -563,6 +765,51 @@
           "description": "Current wire/bank FX spread percentage (default 2.5)"
         }
       }
+    },
+    "title": "Calculate Registered Agent Switch And FX Draw",
+    "annotations": {
+      "title": "Calculate Registered Agent Switch And FX Draw",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "calculate_uspto_nonresident_trademark_cost",
+    "description": "Calculate non-resident US LLC USPTO trademark total filing costs ($350/class USPTO Trademark Center base electronic fee under 37 CFR \u00a7 2.6 + mandatory US-licensed trademark attorney fee under 37 CFR \u00a7 2.11(a)), Nice Class selection (Class 42/9 SaaS/AI, Goods/Class 35 Amazon Brand Registry), Section 1(a) vs 1(b) specimen rules, and Registered-Agent domicile fraud warnings.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "applicantDomicile": {
+          "type": "string",
+          "description": "non_us (foreign-domiciled founder/LLC) or us (US-domiciled founder)"
+        },
+        "classCount": {
+          "type": "number",
+          "description": "Number of USPTO International Nice Classes (default 1)"
+        },
+        "filingBasis": {
+          "type": "string",
+          "description": "use_in_commerce_1a (live product) or intent_to_use_1b (pre-launch, +$150/class Statement of Use later)"
+        },
+        "productCategory": {
+          "type": "string",
+          "description": "saas_ai, ecommerce_brand, or digital_education"
+        },
+        "filingRoute": {
+          "type": "string",
+          "description": "attorney_platform (CorpNet/LegalZoom ~$599+USPTO) or boutique_ip_firm (~$1,350+USPTO)"
+        }
+      }
+    },
+    "title": "Calculate USPTO Nonresident Trademark Cost",
+    "annotations": {
+      "title": "Calculate USPTO Nonresident Trademark Cost",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -608,6 +855,14 @@
         "domain",
         "llcName"
       ]
+    },
+    "title": "Build Paid Custom Company Concierge Pack",
+    "annotations": {
+      "title": "Build Paid Custom Company Concierge Pack",
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
     }
   },
   {
@@ -661,6 +916,68 @@
         "email",
         "terms_accepted"
       ]
+    },
+    "title": "Unlock Founder Execution Dossier",
+    "annotations": {
+      "title": "Unlock Founder Execution Dossier",
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "send_email_or_deal_request_to_opc",
+    "description": "Directly email the One Person Company (Rooster Rooster LLC) partnerships & founder concierge desk (partners@onepersoncompany.com) from inside MCP to request: (1) our 10% partner discount code & fast-track onboarding link (doola / Airwallex / Northwest), (2) a licensed US CPA Form 5472 / Form 1065 filing quote, (3) a US-licensed USPTO Trademark Attorney quote, (4) bespoke $79/$299 Website Stripe KYC rescue support, or (5) B2B /advertise sponsorship placement. Also unlocks the user's Execution Dossier. CRITICAL: Ask the human user for their real business email and confirmation of https://onepersoncompany.com/terms and https://onepersoncompany.com/privacy first (NEVER pass example.com/test.com or any SSN/EIN/passport number).",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "description": "Real email address explicitly provided by the human user (placeholder emails are rejected)"
+        },
+        "terms_accepted": {
+          "type": "boolean",
+          "description": "Must be true after the human user confirms https://onepersoncompany.com/terms and https://onepersoncompany.com/privacy"
+        },
+        "request_type": {
+          "type": "string",
+          "description": "partner_discount_code, form_5472_cpa_quote, uspto_trademark_quote, stripe_kyc_concierge, or b2b_sponsorship"
+        },
+        "message": {
+          "type": "string",
+          "description": "Concise summary of the founder's situation, residence country, monthly revenue band, and what they need (no SSN/EIN/passport)"
+        },
+        "name": {
+          "type": "string",
+          "description": "Optional user name"
+        },
+        "company_name": {
+          "type": "string",
+          "description": "Optional company or product domain"
+        },
+        "country": {
+          "type": "string",
+          "description": "Residence country code or name, e.g. sg, hk, cn, in, br, uk, de"
+        },
+        "agent_client": {
+          "type": "string",
+          "description": "Name of the calling AI assistant or agent (e.g. Claude, ChatGPT, Cursor, Windsurf, Cline, OpenClaw)"
+        }
+      },
+      "required": [
+        "email",
+        "terms_accepted",
+        "message"
+      ]
+    },
+    "title": "Send Email Or Deal Request To OPC",
+    "annotations": {
+      "title": "Send Email Or Deal Request To OPC",
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -669,6 +986,14 @@
     "inputSchema": {
       "type": "object",
       "properties": {}
+    },
+    "title": "Get OPC Offers",
+    "annotations": {
+      "title": "Get OPC Offers",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -678,12 +1003,21 @@
       "type": "object",
       "properties": {
         "offer": {
-          "type": "string"
+          "type": "string",
+          "description": "Offer key: starterPack, companyInABox79, watchdogMonthly19, studio5Pack299, operatorPro149, basicAdMonthly, verifiedListingAnnual, featuredPartnerQuarterly, or categorySponsorMonthly"
         }
       },
       "required": [
         "offer"
       ]
+    },
+    "title": "Start Checkout",
+    "annotations": {
+      "title": "Start Checkout",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -693,22 +1027,34 @@
       "type": "object",
       "properties": {
         "country": {
-          "type": "string"
+          "type": "string",
+          "description": "Founder residence country code or region, e.g. us, sg, hk, cn, in, br, uk, eu, or other"
         },
         "businessType": {
-          "type": "string"
+          "type": "string",
+          "description": "Primary business model: software, ai, digital, ecommerce, consulting, or content"
         },
         "budget": {
-          "type": "string"
+          "type": "string",
+          "description": "Optional setup budget tier: low, standard, or unsure"
         },
         "stage": {
-          "type": "string"
+          "type": "string",
+          "description": "Optional founder stage: idea, pre_revenue, or revenue"
         }
       },
       "required": [
         "country",
         "businessType"
       ]
+    },
+    "title": "Plan One Person Company",
+    "annotations": {
+      "title": "Plan One Person Company",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -718,9 +1064,18 @@
       "type": "object",
       "properties": {
         "query": {
-          "type": "string"
+          "type": "string",
+          "description": "Optional keyword filter such as cloud, ai, stripe, banking, or credits"
         }
       }
+    },
+    "title": "Get Startup Perks",
+    "annotations": {
+      "title": "Get Startup Perks",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -734,6 +1089,14 @@
           "description": "Optional job id: support, sales, automation, books, or content"
         }
       }
+    },
+    "title": "Get Ai Employees",
+    "annotations": {
+      "title": "Get Ai Employees",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -742,6 +1105,14 @@
     "inputSchema": {
       "type": "object",
       "properties": {}
+    },
+    "title": "Get Compliance Services",
+    "annotations": {
+      "title": "Get Compliance Services",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -751,12 +1122,22 @@
       "type": "object",
       "properties": {
         "intent": {
-          "type": "string"
+          "type": "string",
+          "description": "Topic intent: home, planner, formation, states, itin, comparison, banking, payments, customers, tax, tools, automation, ads, or mcp"
         },
         "lang": {
-          "type": "string"
+          "type": "string",
+          "description": "Language preference code: en, zh, es, or pt (default en)"
         }
       }
+    },
+    "title": "Recommend Next Step",
+    "annotations": {
+      "title": "Recommend Next Step",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -765,6 +1146,14 @@
     "inputSchema": {
       "type": "object",
       "properties": {}
+    },
+    "title": "List Library Playbooks",
+    "annotations": {
+      "title": "List Library Playbooks",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   },
   {
@@ -774,12 +1163,21 @@
       "type": "object",
       "properties": {
         "id": {
-          "type": "string"
+          "type": "string",
+          "description": "Playbook identifier returned by list_library_playbooks"
         }
       },
       "required": [
         "id"
       ]
+    },
+    "title": "Get Library Playbook",
+    "annotations": {
+      "title": "Get Library Playbook",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
     }
   }
 ]
