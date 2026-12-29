@@ -1,6 +1,8 @@
 # US LLC, Form 5472, W-8BEN vs W-9, Live Website KYC & Non-Resident Banking MCP Server (`v2.2.1`)
 
 [![us-llc-5472-mcp MCP server](https://glama.ai/mcp/servers/xq002011-cpu/us-llc-5472-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xq002011-cpu/us-llc-5472-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xq002011-cpu-us-llc-5472-mcp-670e926d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xq002011-cpu-us-llc-5472-mcp-670e926d)
+
 
 Zero-auth Remote Streamable-HTTP & Stdio Model Context Protocol (MCP) server (`36` tools), OpenAPI 3.1 REST Decision & Website KYC Scanner Engine, and portable `SKILL.md` for global solo founders, AI agents, and SaaS builders. Operated by **Rooster Rooster LLC** ([onepersoncompany.com](https://onepersoncompany.com/mcp)).
 
