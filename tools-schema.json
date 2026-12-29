@@ -181,7 +181,7 @@
   },
   {
     "name": "form_5472_deadline",
-    "description": "Calculate a Form 5472 due date and $25,000 IRC \u00a7 6038A penalty rules for a foreign-owned US LLC.",
+    "description": "Calculate a Form 5472 due date and $25,000 IRC \u00a7 6038A penalty rules for a foreign-owned US LLC, plus standalone licensed US CPA e-filing options.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -198,6 +198,43 @@
     "title": "Form 5472 Deadline",
     "annotations": {
       "title": "Form 5472 Deadline",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "assess_missed_form_5472_penalty_and_rescue",
+    "description": "Calculate total IRC \u00a7 6038A statutory penalty exposure ($25,000 per unfiled year + $25,000 per 30-day continuation after IRS CP15 notice) for a foreign-owned single-member US LLC that missed prior-year Form 5472 filings (including $0-revenue LLCs where owner paid formation/RA fees), returning the 26 CFR \u00a7 1.6038A-4 Reasonable Cause CPA remediation roadmap, licensed CPA penalty-removal links (/go/form5472-online), and corporate capital-ledger governance pack.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "missedYears": {
+          "type": "number",
+          "description": "Number of unfiled prior tax years from 1 to 10 (default 1)"
+        },
+        "receivedIrsNoticeCp15": {
+          "type": "boolean",
+          "description": "True if an IRS CP15 $25,000 penalty notice has already been received (default false)"
+        },
+        "monthsSinceIrsNotice": {
+          "type": "number",
+          "description": "Months elapsed since receiving the IRS CP15 notice (default 0)"
+        },
+        "zeroRevenueOnlyOwnerFees": {
+          "type": "boolean",
+          "description": "True if LLC had $0 sales and owner only paid formation/agent fees (default true)"
+        },
+        "state": {
+          "type": "string",
+          "description": "LLC formation state code: wy, de, nm, fl, tx, or ca (default wy)"
+        }
+      }
+    },
+    "title": "Assess Missed Form 5472 Penalty And Rescue",
+    "annotations": {
+      "title": "Assess Missed Form 5472 Penalty And Rescue",
       "readOnlyHint": true,
       "destructiveHint": false,
       "idempotentHint": true,
@@ -806,6 +843,50 @@
     "title": "Calculate USPTO Nonresident Trademark Cost",
     "annotations": {
       "title": "Calculate USPTO Nonresident Trademark Cost",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "preview_custom_llc_compliance_and_kyc_pack",
+    "description": "Free zero-auth personalized preview of the 13-14 custom legal, bank-KYC, Stripe-underwriting & AI-GEO files (footer-kyc-snippet.html, Single-Member Operating Agreement & Bank Resolution, terms.html, privacy.html, refund.html, llms.txt, Stripe Reserve Appeal, W-8BEN Enterprise AP Packet) tailored to a founder's exact US LLC name and domain, showing live excerpts, byte counts, and instant $29/$79/$299 Stripe unlock links. Never pass SSN/EIN/passport.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "description": "Founder's public domain name, e.g. acmesaas.io"
+        },
+        "llcName": {
+          "type": "string",
+          "description": "US LLC legal name, e.g. Acme Global Labs LLC"
+        },
+        "state": {
+          "type": "string",
+          "description": "US formation state, e.g. Wyoming or Delaware (default Wyoming)"
+        },
+        "memberCountry": {
+          "type": "string",
+          "description": "Founder residence country or region (default Non-US Resident)"
+        },
+        "businessModel": {
+          "type": "string",
+          "description": "Short description of SaaS, AI, digital, or e-commerce product"
+        },
+        "refundDays": {
+          "type": "number",
+          "description": "Refund policy window in days (default 14)"
+        }
+      },
+      "required": [
+        "domain"
+      ]
+    },
+    "title": "Preview Custom LLC Compliance And KYC Pack",
+    "annotations": {
+      "title": "Preview Custom LLC Compliance And KYC Pack",
       "readOnlyHint": true,
       "destructiveHint": false,
       "idempotentHint": true,
