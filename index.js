@@ -6,7 +6,7 @@ import fs from "node:fs";
 import readline from "node:readline";
 
 const SERVER_NAME = "onepersoncompany-mcp";
-const SERVER_VERSION = "2.4.0";
+const SERVER_VERSION = "2.5.0";
 const ENDPOINT = process.env.OPC_MCP_URL || "https://onepersoncompany.com/api/mcp";
 const EMBEDDED_TOOLS = JSON.parse(
   fs.readFileSync(new URL("./tools-schema.json", import.meta.url), "utf8")

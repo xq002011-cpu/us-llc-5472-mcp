@@ -3,7 +3,7 @@
   "name": "com.onepersoncompany/mcp",
   "title": "One Person Company \u2014 US LLC, Tax & Banking Calculators",
   "description": "38 zero-auth US LLC, IRS Form 5472, EIN/ITIN, W-8/W-9, MoR break-even & Stripe/bank KYC tools.",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "websiteUrl": "https://onepersoncompany.com/mcp",
   "repository": {
     "url": "https://github.com/xq002011-cpu/us-llc-5472-mcp",

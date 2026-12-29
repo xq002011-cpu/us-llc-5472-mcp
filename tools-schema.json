@@ -1179,5 +1179,51 @@
       "idempotentHint": true,
       "openWorldHint": false
     }
+  },
+  {
+    "name": "get_my_company_compliance_memory",
+    "description": "Retrieve a founder's saved US LLC compliance profile, live 2027 statutory filing countdowns in days (IRS Form 5472 April 15 $25,000 penalty deadline, Delaware $300 June 1 tax, quarterly estimated dates), next lifecycle action, and unlocked Partner Deal Vault using their dossier_token (dos_...) or email. Zero SSN/EIN/passport accepted.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "dossier_token": {
+          "type": "string",
+          "description": "Saved dossier_token (dos_...) returned by unlock_founder_execution_dossier"
+        },
+        "email": {
+          "type": "string",
+          "description": "Optional founder business email if dossier_token is not yet saved in memory"
+        }
+      }
+    },
+    "title": "Get My Company Compliance Memory",
+    "annotations": {
+      "title": "Get My Company Compliance Memory",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "discover_companion_mcp_suite",
+    "description": "Discover recommended companion MCP servers, 24/7 cloud autonomous AI employee platforms, and specialized vertical MCP endpoints (Stripe KYC, Startup Cloud Perks, IRS Form 5472 Tax, MoR vs LLC, USPTO Trademark) with 1-click Cursor, VS Code, Claude Desktop, and 1-command CLI suite install links.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "category": {
+          "type": "string",
+          "description": "Optional filter: all, ai_agents, banking_kyc, perks_credits, tax_5472, payments_mor, or trademark_ein (default all)"
+        }
+      }
+    },
+    "title": "Discover Companion Mcp Suite",
+    "annotations": {
+      "title": "Discover Companion Mcp Suite",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
   }
 ]

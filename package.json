@@ -1,6 +1,6 @@
 {
   "name": "onepersoncompany-mcp",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "description": "Zero-dependency stdio & Streamable-HTTP MCP server for One Person Company v2.4.0: 38 deterministic US LLC, IRS Form 5472, EIN/ITIN, W-8/W-9, MoR break-even, and Stripe/bank KYC tools.",
   "type": "module",
   "homepage": "https://onepersoncompany.com/mcp",
