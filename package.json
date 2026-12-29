@@ -1,7 +1,7 @@
 {
   "name": "onepersoncompany-mcp",
-  "version": "2.6.0",
-  "description": "Zero-dependency stdio & Streamable-HTTP MCP server for One Person Company v2.6.0: 42 deterministic US LLC, IRS Form 5472 ($25k penalty rescue), EIN/ITIN, W-8/W-9, MoR break-even, and Stripe/bank KYC tools.",
+  "version": "3.1.0",
+  "description": "Hot-extensible zero-dependency stdio & Streamable-HTTP MCP bridge for One Person Company v3.1.0: 48+ deterministic US LLC, IRS Form 5472 (10% code ONEPERSONCOMPANY10), EIN/ITIN, W-8/W-9, Next.js KYC patch, and MoR tools with live list_changed push.",
   "type": "module",
   "homepage": "https://onepersoncompany.com/mcp",
   "repository": {
