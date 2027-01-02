@@ -359,7 +359,7 @@
   },
   {
     "name": "audit_form_ss4_foreign_ein",
-    "description": "Generate a deterministic IRS Form SS-4 line-by-line filing & fax blueprint (+1-855-215-1627) for non-SSN foreign founders (Line 7b 'Foreign' rule, Line 9a Disregarded Entity wording, wet-ink signature rules) versus SSN/ITIN online EIN applicants. Use it for 'how to fill out IRS Form SS-4 without an SSN by fax', 'Form SS-4 Line 7b Foreign and fax number for non-resident LLC EIN'.",
+    "description": "Generate a deterministic IRS Form SS-4 line-by-line filing & fax blueprint for non-SSN foreign founders (Line 7b 'Foreign' rule, Line 9a Disregarded Entity wording, wet-ink signature rules) versus SSN/ITIN online EIN applicants. Use it for 'how to fill out IRS Form SS-4 without an SSN by fax', 'Form SS-4 Line 7b Foreign and fax number for non-resident LLC EIN'.",
     "inputSchema": {
       "type": "object",
       "properties": {
